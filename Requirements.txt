@@ -1,0 +1,7 @@
+
+
+📚 Libraries
+
+* requests
+* beautifulsoup4 (bs4)
+* pandas
